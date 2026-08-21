@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffdfa">
+  <title>outmeme.lol</title>
+  <meta name="description" content="No ads, no API keys, no revenue sharing. Just outbid your competition to get to the top.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#claim">Skip to claim</a>
+  <div class="page">
+    <header class="hero">
+      <h1>
+        <a class="wordmark" href="/">
+          <svg viewBox="0 0 36 28" fill="none" aria-hidden="true" class="mark">
+            <rect x="22" y="0" width="14" height="6" rx="3" class="mark-top"/>
+            <rect x="12" y="11" width="24" height="6" rx="3" class="mark-bar"/>
+            <rect x="0" y="22" width="36" height="6" rx="3" class="mark-bar"/>
+          </svg>
+          <span>outmeme<span class="dot">.</span>lol</span>
+        </a>
+      </h1>
+      <p class="live-pill" id="live-pill">
+        <span class="live-dot" aria-hidden="true"></span>
+        <strong id="mode-pill">paper</strong>
+        <span> · </span>
+        <span id="bids">0 bids</span>
+        <span> · </span>
+        <span id="vol">0 SOL vol</span>
+      </p>
+      <p class="tagline">
+        No ads, no API keys, no revenue sharing. Just outbid your competition to get to the top.
+        <span class="hook">Will you take #1 when this site goes viral?</span>
+      </p>
+    </header>
+
+    <section id="claim">
+      <h2 class="claim-title">
+        <span>Claim #1 for</span>
+        <span class="stepper">
+          <button type="button" id="amt-down" aria-label="Decrease bid">−</button>
+          <label class="amt">
+            <span class="sr-only">Bid in SOL</span>
+            <span class="amt-ghost" id="amt-ghost" aria-hidden="true">0.05</span>
+            <span class="amt-edit">
+              <input id="amount" inputmode="decimal" value="0.05">
+              <span class="amt-unit">SOL</span>
+            </span>
+          </label>
+          <button type="button" id="amt-up" aria-label="Increase bid">+</button>
+        </span>
+      </h2>
+      <p class="help" id="price-hint">Your amount decides the rank. Paying less than the #1 price still puts you on the board at whatever place that bid can take.</p>
+      <form id="bid-form" novalidate>
+        <div class="field">
+          <span class="field-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><ellipse cx="12" cy="12" rx="4" ry="10" stroke="currentColor" stroke-width="1.5"/><path d="M2 12H22" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></svg>
+          </span>
+          <input id="mint" name="mint" autocomplete="off" spellcheck="false" required placeholder="Token mint or pump.fun CA">
+        </div>
+        <input id="ticker" name="ticker" maxlength="16" placeholder="Ticker (auto from DexScreener)">
+        <input id="pitch" name="pitch" maxlength="180" placeholder="One-line pitch — why this coin owns #1">
+        <button type="submit" id="submit-btn">Outbid</button>
+        <p class="already">Already on the list? Enter the same mint and up your bid to get back to the top.</p>
+        <p id="form-msg" class="msg" role="status"></p>
+        <button type="button" id="wallet-btn" class="quiet">Paper wallet ready</button>
+      </form>
+      <p id="status-line" class="banner" hidden></p>
+    </section>
+
+    <div id="board" class="board"></div>
+    <p class="refresh-wrap">
+      <button type="button" id="refresh" class="quiet">Refresh</button>
+    </p>
+    <footer>
+      <p>Bids are spent. #1 is rented for 30 minutes. Paper mode writes nothing to chain.</p>
+    </footer>
+  </div>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

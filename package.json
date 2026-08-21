@@ -1,0 +1,14 @@
+{
+  "name": "outmeme",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Timed SOL attention auction for pump.fun coins.",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
