@@ -1,6 +1,8 @@
 # Outmeme
 
-Timed SOL attention auction for pump.fun coins.
+**Repo:** [github.com/Ceejayski/outmeme](https://github.com/Ceejayski/outmeme)
+
+Timed SOL attention auction for pump.fun coins. Same mechanic as [outbid.lol](https://outbid.lol): highest bid owns the jumbotron. Ours is SOL, a 30-minute lease, and pump.fun mints instead of SaaS URLs.
 
 Highest bid sits the jumbotron for 30 minutes. When the clock dies the crown is defenseless — `0.05 SOL` snipes it. Spite is the payment method.
 
